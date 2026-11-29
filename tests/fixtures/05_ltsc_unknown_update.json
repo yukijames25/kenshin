@@ -1,0 +1,103 @@
+{
+  "kenshin": "0.1.0",
+  "collectedAt": "2026-11-29 10:00",
+  "computerName": "KARTE-01",
+  "isAdmin": false,
+  "os": {
+    "productName": "Windows 10 Enterprise LTSC 2021",
+    "editionId": "EnterpriseS",
+    "displayVersion": "21H2",
+    "build": 19044
+  },
+  "lastUpdate": null,
+  "users": [
+    {
+      "name": "karte",
+      "enabled": true,
+      "lastLogon": null,
+      "passwordRequired": true,
+      "builtin": ""
+    }
+  ],
+  "admins": [
+    "UKETSUKE-PC\\hoshu"
+  ],
+  "currentUser": "KARTE-01\\karte",
+  "passwordPolicy": null,
+  "passwordComplexity": null,
+  "usb": {
+    "usbstorStart": 4,
+    "denyAll": null,
+    "denyRead": null,
+    "denyWrite": null
+  },
+  "remoteTools": [],
+  "remoteRegistryRunning": false,
+  "smb1": {
+    "server": null,
+    "clientDriverStart": 4
+  },
+  "rdp": {
+    "enabled": false,
+    "nla": true
+  },
+  "firewall": [
+    {
+      "profile": "Domain",
+      "enabled": true
+    },
+    {
+      "profile": "Private",
+      "enabled": true
+    },
+    {
+      "profile": "Public",
+      "enabled": true
+    }
+  ],
+  "securityLogMaxBytes": 134217728,
+  "auditLogon": null,
+  "antivirus": [
+    {
+      "name": "Windows Defender",
+      "state": 397568
+    }
+  ],
+  "defender": {
+    "realtime": true,
+    "signatureAgeDays": 1
+  },
+  "bitlocker": null,
+  "screenLock": {
+    "inactivitySecs": 600,
+    "screenSaverSecure": null,
+    "screenSaverTimeout": null
+  },
+  "helloForBusinessPolicy": null,
+  "_expect": {
+    "1-①": "書類",
+    "2-①": "書類",
+    "2-②": "書類",
+    "2-③": "書類",
+    "2-⑧": "書類",
+    "2-⑪": "書類",
+    "2-⑭": "書類",
+    "3-①": "書類",
+    "3-②": "書類",
+    "3-③": "書類",
+    "4-①": "書類",
+    "2-④": "要確認",
+    "2-⑤": "はい",
+    "2-⑥": "要確認",
+    "2-⑦": "要確認",
+    "2-⑨": "はい",
+    "2-⑩": "要確認",
+    "2-⑫": "要確認",
+    "2-⑬": "要確認"
+  },
+  "_extra": {
+    "evidence": {
+      "2-⑥": "LTSC"
+    }
+  }
+}

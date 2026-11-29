@@ -1,0 +1,136 @@
+{
+  "kenshin": "0.1.0",
+  "collectedAt": "2026-11-29 10:00",
+  "computerName": "UKETSUKE-PC",
+  "isAdmin": true,
+  "os": {
+    "productName": "Windows 11 Pro",
+    "editionId": "Professional",
+    "displayVersion": "24H2",
+    "build": 26100
+  },
+  "lastUpdate": "2026-11-10",
+  "users": [
+    {
+      "name": "uketsuke",
+      "enabled": true,
+      "lastLogon": "2026-11-28",
+      "passwordRequired": true,
+      "builtin": ""
+    },
+    {
+      "name": "shinsatsu2",
+      "enabled": true,
+      "lastLogon": null,
+      "passwordRequired": true,
+      "builtin": ""
+    },
+    {
+      "name": "kensa",
+      "enabled": true,
+      "lastLogon": "2026-11-27",
+      "passwordRequired": false,
+      "builtin": ""
+    }
+  ],
+  "admins": [
+    "UKETSUKE-PC\\hoshu"
+  ],
+  "currentUser": "UKETSUKE-PC\\uketsuke",
+  "passwordPolicy": {
+    "minLength": 8,
+    "maxAgeDays": null,
+    "lockoutThreshold": 5
+  },
+  "passwordComplexity": 0,
+  "usb": {
+    "usbstorStart": 3,
+    "denyAll": null,
+    "denyRead": null,
+    "denyWrite": 1
+  },
+  "remoteTools": [],
+  "remoteRegistryRunning": false,
+  "smb1": {
+    "server": null,
+    "clientDriverStart": 4
+  },
+  "rdp": {
+    "enabled": false,
+    "nla": true
+  },
+  "firewall": [
+    {
+      "profile": "Domain",
+      "enabled": true
+    },
+    {
+      "profile": "Private",
+      "enabled": true
+    },
+    {
+      "profile": "Public",
+      "enabled": true
+    }
+  ],
+  "securityLogMaxBytes": 134217728,
+  "auditLogon": {
+    "raw": "成功",
+    "success": true,
+    "failure": false
+  },
+  "antivirus": [
+    {
+      "name": "Windows Defender",
+      "state": 397568
+    }
+  ],
+  "defender": {
+    "realtime": true,
+    "signatureAgeDays": 1
+  },
+  "bitlocker": {
+    "protection": false
+  },
+  "screenLock": {
+    "inactivitySecs": 600,
+    "screenSaverSecure": null,
+    "screenSaverTimeout": null
+  },
+  "helloForBusinessPolicy": null,
+  "_expect": {
+    "1-①": "書類",
+    "2-①": "書類",
+    "2-②": "書類",
+    "2-③": "書類",
+    "2-⑧": "書類",
+    "2-⑪": "書類",
+    "2-⑭": "書類",
+    "3-①": "書類",
+    "3-②": "書類",
+    "3-③": "書類",
+    "4-①": "書類",
+    "2-④": "要確認",
+    "2-⑤": "要確認",
+    "2-⑥": "いいえ",
+    "2-⑦": "いいえ",
+    "2-⑨": "要確認",
+    "2-⑩": "要確認",
+    "2-⑫": "要確認",
+    "2-⑬": "いいえ"
+  },
+  "_extra": {
+    "evidence": {
+      "2-⑦": "kensa",
+      "2-⑥": "新しいセキュリティ更新は出ません",
+      "2-⑬": "失敗は記録していません"
+    },
+    "reference": {
+      "注意": 1
+    },
+    "next": {
+      "2-⑦": "kensa",
+      "2-⑨": "QR リーダー"
+    }
+  }
+}

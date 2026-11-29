@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>kenshin hero</title>
+<!-- Source of assets/hero.png. Render: msedge --headless=new --screenshot=hero.png --window-size=1600,900 --force-device-scale-factor=2 hero.html -->
+<style>
+  :root { --paper:#fbfaf6; --ink:#1d2327; --sub:#5f6a70; --line:#dcd8ce; --ok:#2f8f6b; --no:#d1492e; --chk:#d9902b; --doc:#7a8a92; --teal:#1f7a8c; }
+  html, body { margin:0; width:1600px; height:900px; background:var(--paper); overflow:hidden; font-family:"Noto Sans JP","Yu Gothic",sans-serif; }
+  .left { position:absolute; left:110px; top:180px; width:660px; }
+  .word { font-size:128px; font-weight:900; color:var(--ink); letter-spacing:-0.03em; line-height:1; }
+  .word .m { color:var(--teal); }
+  .tag { margin-top:44px; font-size:46px; font-weight:900; color:var(--ink); line-height:1.35; }
+  .sub { margin-top:24px; font-size:25px; color:var(--sub); line-height:1.6; }
+  .card { position:absolute; right:84px; top:120px; width:640px; background:#fff; border:3px solid var(--ink);
+          border-radius:18px; padding:26px 30px; box-shadow:10px 10px 0 var(--line); }
+  .card h3 { margin:0 0 6px; font-size:24px; color:var(--sub); font-weight:700; }
+  .sum { display:flex; gap:10px; margin:8px 0 12px; }
+  .sum span { font-size:20px; font-weight:800; padding:4px 12px; border-radius:8px; border:2px solid; }
+  .row { display:grid; grid-template-columns:70px 1fr 104px; gap:14px; align-items:center; padding:11px 0; border-bottom:2px dashed var(--line); }
+  .row:last-child { border-bottom:0; }
+  .id { font-size:24px; font-weight:900; color:var(--ink); font-family:"Cascadia Mono",Consolas,monospace; }
+  .what { font-size:22px; color:var(--ink); line-height:1.35; }
+  .what small { display:block; font-size:17px; color:var(--sub); }
+  .v { font-size:20px; font-weight:900; color:#fff; border-radius:8px; text-align:center; padding:5px 0; }
+  .no { background:var(--no); } .chk { background:var(--chk); } .yes { background:var(--ok); } .doc { background:var(--doc); }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="word">ken<span class="m">shin</span></div>
+    <div class="tag">診療所の PC を、<br>チェックリストの番号で健診。</div>
+    <div class="sub">厚労省「令和8年度版 サイバーセキュリティ対策<br>チェックリスト」に沿って、PC の設定を読むだけ。<br>ダブルクリックで動き、設定は変えません。</div>
+  </div>
+  <div class="card">
+    <h3>受付 PC の点検結果</h3>
+    <div class="sum"><span style="color:var(--no)">いいえ 5</span><span style="color:#b3721a">要確認 3</span><span style="color:var(--ok)">はい 0</span><span style="color:var(--doc)">書類で確認 11</span></div>
+    <div class="row"><div class="id">2-⑤</div><div class="what">不要なアカウント<small>3月に辞めた人のアカウントが有効</small></div><div class="v no">いいえ</div></div>
+    <div class="row"><div class="id">2-⑥</div><div class="what">セキュリティパッチ<small>Windows 10 は 2025-10-14 でサポート終了</small></div><div class="v no">いいえ</div></div>
+    <div class="row"><div class="id">2-⑦</div><div class="what">パスワード13桁以上<small>最小の長さ 0 文字</small></div><div class="v no">いいえ</div></div>
+    <div class="row"><div class="id">2-⑨</div><div class="what">USB の接続制限<small>USB メモリを自由に使える</small></div><div class="v no">いいえ</div></div>
+    <div class="row"><div class="id">2-④</div><div class="what">管理者権限の明確化<small>受付のアカウントが管理者</small></div><div class="v chk">要確認</div></div>
+    <div class="row"><div class="id">2-②</div><div class="what">リモート保守の確認<small>TeamViewer あり → 依頼文つき</small></div><div class="v doc">書類</div></div>
+  </div>
+</body>
+</html>

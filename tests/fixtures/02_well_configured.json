@@ -1,0 +1,134 @@
+{
+  "kenshin": "0.1.0",
+  "collectedAt": "2026-11-29 10:00",
+  "computerName": "UKETSUKE-PC",
+  "isAdmin": true,
+  "os": {
+    "productName": "Windows 11 Pro",
+    "editionId": "Professional",
+    "displayVersion": "25H2",
+    "build": 26200
+  },
+  "lastUpdate": "2026-11-20",
+  "users": [
+    {
+      "name": "uketsuke",
+      "enabled": true,
+      "lastLogon": "2026-11-28",
+      "passwordRequired": true,
+      "builtin": ""
+    },
+    {
+      "name": "Administrator",
+      "enabled": false,
+      "lastLogon": null,
+      "passwordRequired": true,
+      "builtin": "administrator"
+    },
+    {
+      "name": "Guest",
+      "enabled": false,
+      "lastLogon": null,
+      "passwordRequired": false,
+      "builtin": "guest"
+    },
+    {
+      "name": "DefaultAccount",
+      "enabled": false,
+      "lastLogon": null,
+      "passwordRequired": false,
+      "builtin": "system"
+    }
+  ],
+  "admins": [
+    "UKETSUKE-PC\\hoshu"
+  ],
+  "currentUser": "UKETSUKE-PC\\uketsuke",
+  "passwordPolicy": {
+    "minLength": 14,
+    "maxAgeDays": null,
+    "lockoutThreshold": 10
+  },
+  "passwordComplexity": 1,
+  "usb": {
+    "usbstorStart": 4,
+    "denyAll": null,
+    "denyRead": null,
+    "denyWrite": null
+  },
+  "remoteTools": [],
+  "remoteRegistryRunning": false,
+  "smb1": {
+    "server": null,
+    "clientDriverStart": 4
+  },
+  "rdp": {
+    "enabled": false,
+    "nla": true
+  },
+  "firewall": [
+    {
+      "profile": "Domain",
+      "enabled": true
+    },
+    {
+      "profile": "Private",
+      "enabled": true
+    },
+    {
+      "profile": "Public",
+      "enabled": true
+    }
+  ],
+  "securityLogMaxBytes": 134217728,
+  "auditLogon": {
+    "raw": "Success and Failure",
+    "success": true,
+    "failure": true
+  },
+  "antivirus": [
+    {
+      "name": "Windows Defender",
+      "state": 397568
+    }
+  ],
+  "defender": {
+    "realtime": true,
+    "signatureAgeDays": 1
+  },
+  "bitlocker": {
+    "protection": true
+  },
+  "screenLock": {
+    "inactivitySecs": 600,
+    "screenSaverSecure": null,
+    "screenSaverTimeout": null
+  },
+  "helloForBusinessPolicy": null,
+  "_expect": {
+    "1-①": "書類",
+    "2-①": "書類",
+    "2-②": "書類",
+    "2-③": "書類",
+    "2-⑧": "書類",
+    "2-⑪": "書類",
+    "2-⑭": "書類",
+    "3-①": "書類",
+    "3-②": "書類",
+    "3-③": "書類",
+    "4-①": "書類",
+    "2-④": "要確認",
+    "2-⑤": "はい",
+    "2-⑥": "はい",
+    "2-⑦": "はい",
+    "2-⑨": "はい",
+    "2-⑩": "要確認",
+    "2-⑫": "要確認",
+    "2-⑬": "はい"
+  },
+  "_extra": {
+    "reference": {
+      "注意": 0
+    }
+  }
+}
