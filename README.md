@@ -6,6 +6,8 @@
 
 <sub>A read-only PowerShell check of a clinic's Windows PC against the numbered items of Japan's MHLW cybersecurity checklist for medical institutions (FY2026 edition), with evidence and a letter to the maintenance vendor.</sub>
 
+<p align="center"><img src="assets/report.png" alt="kenshin の報告書の例（架空の受付 PC）" width="90%"><br><sub>報告書の例（架空の受付 PC。項目番号ごとに判定・根拠・次にすることが並び、下に保守事業者への依頼文が付きます）</sub></p>
+
 ## なぜ作ったか
 
 2023年4月の医療法施行規則の改正で、診療所の管理者にもサイバーセキュリティ対策が**義務**になりました。立入検査ではこのチェックリストを確認し、令和8年度中にすべての項目を「はい」にするよう求められています。2026年度からは G-MIS で診療所の調査も始まりました。
